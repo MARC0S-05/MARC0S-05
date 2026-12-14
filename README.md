@@ -55,7 +55,6 @@ todos os dias.
 
 <table>
   <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=MARC0S-05&theme=dark&hide_border=false&include_all_commits=true" alt="Estatísticas do GitHub de MARC0S-05"></td>
     <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MARC0S-05&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Linguagens mais usadas por MARC0S-05"></td>
     <td><img src="https://streak-stats.demolab.com/?user=MARC0S-05&theme=dark&hide_border=false" alt="Sequência de contribuições de MARC0S-05"></td>
   </tr>

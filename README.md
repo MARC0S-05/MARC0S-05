@@ -53,7 +53,7 @@ todos os dias.
 
 ## 📊 Git Stats
 
-<table>
+<table align="center">
   <tr>
     <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MARC0S-05&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Linguagens mais usadas por MARC0S-05"></td>
     <td><img src="https://streak-stats.demolab.com/?user=MARC0S-05&theme=dark&hide_border=false" alt="Sequência de contribuições de MARC0S-05"></td>
@@ -64,7 +64,6 @@ todos os dias.
 
 Se quiser trocar ideia sobre código, projetos ou tecnologia, me chama por aí 👇
 
-- **GitHub:** [MARC0S-05](https://github.com/MARC0S-05)
 - **WhatsApp:** [+55 88 99687-5882](https://wa.me/5588996875882)
 - **E-mail:** [marcoslevisouzadasilva@gmail.com](mailto:marcoslevisouzadasilva@gmail.com)
 - **Instagram:** [@__levisousaa](https://www.instagram.com/__levisousaa/)

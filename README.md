@@ -60,14 +60,6 @@ todos os dias.
   </tr>
 </table>
 
-## 📫 Contato
-
-Se quiser trocar ideia sobre código, projetos ou tecnologia, me chama por aí 👇
-
-- **WhatsApp:** [+55 88 99687-5882](https://wa.me/5588996875882)
-- **E-mail:** [marcoslevisouzadasilva@gmail.com](mailto:marcoslevisouzadasilva@gmail.com)
-- **Instagram:** [@__levisousaa](https://www.instagram.com/__levisousaa/)
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:023E8A,100:48CAE4&height=190&section=footer&animation=fadeIn" width="100%" alt="">
 
 <div align="center">
